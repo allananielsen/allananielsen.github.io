@@ -1,0 +1,88 @@
+.TH OWAOV 1 "22 December 1995"
+.SH NAME
+owaov \- one-way analysis of variance
+.SH SYNOPSIS
+.TP
+.B owaov
+.RB [ \-c
+.I nclass nobs_class(1) ...
+.IR nobs_class(nclass) ]
+.RB [ \-B
+.I lambda
+|
+.BR \-l ]
+.br
+.RB [ \-r ]
+.RB [ \-b ]
+.RB [ \-k ]
+.RB [ \-C
+.IR significance ]
+.RB [ \-F
+.IR significance ]
+.SH DESCRIPTION
+.I owaov
+performs one-way analysis of variance.
+It calculates the F-test statistic to test for equal mean values and if desired
+Bartlett- and/or Kendall/Bartlett-test statistics to test for homogeneity of
+variance, all with corresponding significance levels.
+Significance levels are calculated by means of relevant routines from Numerical
+Recipes.
+.sp 0.5
+Input is read over columns, i.e. all observations in class 1
+must appear before observations in class 2 etc.
+The usual ANOVA output is written to
+.IR stdout .
+Significance levels only are written to
+.IR stderr .
+.sp 0.5
+If
+.B \-c
+is missing number of observations must appear before observations
+for each class, number of classes is counted by
+.IR owaov .
+.SH OPTIONS
+.TP
+.B \-c \fI nclass nobs(1) ... nobs(nclass)
+gives number of classes and number of observations in each class;
+if
+.B \-c
+is missing number of observations must appear before observations
+for each class, number of classes is then counted by program
+.TP
+.B \-B \fI lambda 
+apply Box-Cox transformation to input before performing the analysis
+.TP
+.B \-l
+apply ln-transformation to input before performing the analysis
+.TP
+.B \-r
+factor is considered random rather than deterministic
+.TP
+.B \-b
+calculate Bartlett's test statistic for variance homogeneity
+.TP
+.B \-k
+calculate Kendall-Bartlett's test statistic for variance homogeneity
+.TP
+.B \-C \fIsignificance
+significance level for Bartlett's and Kendall-Bartlett's test statistics
+.TP
+.B \-F \fIsignificance
+significance level for F-test statistic (for mean homogeneity)
+.SH REFERENCES
+Conradsen, Knut (1984):
+.I En introduktion til statistik.
+Institut for matematisk statistik og Operationsanalyse,
+Danmarks Tekniske Hoejskole.
+.sp 0.5
+Press, William H., Teukolsky, Saul A., Vetterling, William T., and Flannery,
+Brian P. (1992):
+.I Numerical Recipes in C:
+.I The Art of Scientific Computing, 2nd Edition.
+Cambridge University Press.
+.SH AUTHOR
+.nf
+Allan Aasbjerg Nielsen, M.Sc., Ph.D.
+IMM, Department of Mathematical Modelling
+Technical University of Denmark, Building 321
+Aa@imm.dtu.dk, www.imm.dtu.dk/~aa
