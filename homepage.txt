@@ -1,0 +1,150 @@
+<html>
+<head>
+<title>Allan Aasbjerg Nielsen, homepage</title>
+<meta name="htdig-keywords" content="image processing, image analysis, multivariate statistics, geostatistics, satellite and airborne radar and multi- and hyperspectral optical remote sensing, imaging, spectroscopy, chemometrics, machine learning, exploratory data analysis, data mining, data science, geoinformatics, Denmark, Danmark, Scandinavia, Europa, Europe">
+</head>
+<body bgcolor="#bbbbbb" style='font-family:Verdana'>
+<!body bgcolor="#bbbbbb" marginwidth=0 marginheight=0 style='font-family:Arial'>
+<!body bgcolor="#cccc00">
+<!body>
+<!strong>
+
+<IMG align="right" SRC="AllanCN.jpg">
+<IMG align="right" SRC="DTU_UK_B1_RGB.png">
+
+<h1><font color="#cc0000">Allan Aasbjerg Nielsen</font></h1>
+<!font size="+1">
+
+<h3><font color="#009900">Associate Professor Emeritus, Ph.D., M.Sc.</font></h3>
+
+<p>
+In <a href="https://people.compute.dtu.dk/alan/homepageDK.html">Danish</a>.
+</p>
+
+<hr>
+
+<p>
+<a href="https://www.dtu.dk" target=_top>Technical University of Denmark</a><br>
+<a href="https://www.compute.dtu.dk/English.aspx" target=_top>DTU Compute - Department of Applied Mathematics and Computer Science</a><br>
+<a href="https://www.compute.dtu.dk/english/research/research-sections/visual-computing" target=_top>Section for Visual Computing</a> (formerly Section for Image Analysis and Computer Graphics)<br>
+Richard Petersens Plads, Building 324<br>
+DK-2800 Kgs. Lyngby, Denmark
+</p>
+
+<p>
+My office is in Building 324, room 181
+</p>
+
+<p>
+Tel +45 4525 3031<br>
+Tel +45 4525 3425 (direct)
+<br>
+<!Tel +45 4525 3425 or +45 4588 6545 (direct)<br>
+Fax +45 4588 1397<br>
+E-mail <a href="mailto:alan@dtu.dk">alan(at)dtu(dot)dk</a>,
+e-mail 'at home' <a href="mailto:allananielsen@gmail.com">allananielsen(at)gmail(dot)com</a><br>
+Internet
+<a href="https://www.dtu.dk/english/service/phonebook/person?id=1730&tab=1">official DTU site</a>
+and https://people.compute.dtu.dk/alan/ (this site)
+<br>
+<!a href="https://www2.imm.dtu.dk/pubdb/personal/showbasket.php?cmd=full_view&id=17&title=Publications&header=&footer=&css=&b=1&e=1&year=&fmt=html&order=year">
+See me in <a href="https://orbit.dtu.dk/en/persons/allan-aasbjerg-nielsen">ORBIT, the DTU Online Research Database in Technology</a>
+<br>
+See me on Google <a href="https://scholar.google.dk/citations?user=gDrl3sIAAAAJ&hl=en">Scholar</a>
+<br>
+See me in the
+<!a href="https://forskningsbasen.deff.dk/en/catalog?utf8=%E2%9C%93&q=Allan+Aasbjerg+Nielsen">
+<a href="https://www.forskningsdatabasen.dk/en/catalog?q=Allan+Aasbjerg+Nielsen&sort=pub_date_tsort+desc%2C+journal_vol_tsort+desc%2C+journal_issue_tsort+desc%2C+journal_page_start_tsort+asc%2C+title_sort+asc">Danish National Research Database</a>
+<br>
+LinkedIn <A href="https://www.linkedin.com/in/allananielsen">linkedin.com/in/allananielsen</a>
+<br>
+Mendeley <A href="https://www.mendeley.com/search/?query=allan+aasbjerg+nielsen&dgcid=md_homepage">mendeley.com/profiles/allan-aasbjerg-nielsen/</a>
+<br>
+ORCID <a href="https://orcid.org/0000-0002-4837-9449">orcid.org/0000-0002-4837-9449</a>
+<br>
+Web of Science
+<a href="https://www.webofscience.com/wos/author/rid/L-2154-2016">webofscience.com/wos/author/rid/L-2154-2016</a>
+<br>
+ResearchGate <a href="https://www.researchgate.net/profile/Allan_Nielsen">researchgate.net/profile/Allan_Nielsen</a>
+<br>
+Scopus <a href="https://www.scopus.com/authid/detail.uri?authorId=14020182400">Author ID: 14020182400</a> (Elsevier)
+</p>
+
+<h3>Areas of primary professional interest</h3>
+
+Mathematical and statistical
+method and algorithm development including computer implementation
+with real-world applications of
+multi- or hyper-variate, spatial, multi-temporal/multi-set/multi-source data in
+<ul>
+<li>
+multivariate statistics,
+geostatistics,
+spatial statistics,
+machine learning,
+geoinformatics,
+(exploratory) data analysis,
+data mining,
+spectroscopy,
+chemometrics,
+data science,
+big data
+<li>image processing and image analysis
+<li>satellite and airborne radar and multi- and hyperspectral optical
+remote sensing, earth observation and imaging spectroscopy
+(with applications in primarily
+mapping,
+mineral exploration,
+geology,
+agriculture,
+forestry,
+environmental monitoring,
+marine biology,
+oceanography,
+geodesy,
+security,
+and
+sea ice mapping)
+<li>operational and business aspects of the above
+<li>check my <a href="https://www.imm.dtu.dk/pubdb/p.php?7000">Plan for future geo-related data science research</a> (2015),
+also available as a slide presentation: <a href="https://www.imm.dtu.dk/pubdb/p.php?6999">Geo-strategy with examples</a> (2015)
+</ul>
+
+<h3>See also</h3>
+
+<ul>
+<li><a href="biography.html">Biography</a>, <a href="CVaa1p.pdf">short CV</a>
+<li><a href="cooperation.html">Cooperation</a>
+<li><a href="projects.html">Projects</a>
+<li><a href="publications.html">Publications</a>
+(also available from
+<!a href="https://www2.imm.dtu.dk/pubdb/personal/showbasket.php?cmd=full_view&id=17&title=Publications&header=&footer=&css=&b=1&e=1&year=&fmt=html&order=year">
+<!database</a>
+<a href="https://orbit.dtu.dk/en/persons/allan-aasbjerg-nielsen(599cc930-55d0-449f-ac37-2f7c5d74378a).html">ORBIT, the DTU Online Research Database in Technology</a>,
+some early publications missing)
+<li><a href="software.html">Software</a>
+<li><a href="talks.html">Talks</a>
+<li><a href="teaching.html">Teaching</a>
+<li><a href="unltd.html"><b>Un</b>Limited</a>
+</ul>
+
+<!/p>
+
+<!a href="Calendar/calendar.htm">
+<!Check my calendar>
+<!/a>
+<!/br>
+<!/br>
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-12791108-1");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+
+</body>
+</html>

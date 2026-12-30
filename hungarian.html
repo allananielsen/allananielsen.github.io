@@ -1,0 +1,346 @@
+<title>Hungarian Notation</title>
+<body background="/images/graycobble.gif" text="#000000" link="#A00000">
+<center>
+<h1>A Short Course in Hungarian Notation</h1> 
+</center><p>
+In general, Hungarian notation names a variable with a lower-case prefix to identify the
+class or usage of the variable.  There is no such thing as standard HN, so the point here
+is to create a consistent notation system.  In this class, we'll use the following standards.
+<pre>
+      c: signed character
+     uc: unsigned character
+      i: integer
+     ui: unsigned integer
+     si: short integer
+     li: long integer
+      n: an integer number where the actual size is irrelevant
+      f: float
+      d: double
+      s: string of characters 
+     sz: string of characters, terminated by a null character
+      b: an integer or character being used as a boolean value
+     by: single byte
+     ct: an integer being used as a counter or tally
+      p: pointer to a structure or general void pointer
+    pfs: file stream pointer
+    pfn: pointer to a function
+     px: pointer to a variable of class x, e.g. pi, pf, pli 
+
+</pre>
+<br>
+<hr>
+<p> These prefixes are combined with an identifying name where each significant part begins
+with a capital letter:
+<ul>
+<p> nUserChoice - holds the selection from a numeric menu
+<p> cUserChoice - holds the selection from an alphabetic menu
+<p> szFileName - a zero-terminated string with a file name in it
+<p> pfsUnsortedNumbers - file pointer to a data file
+<p> ctBytesProcessed - counter of work done
+</ul>
+<hr>
+Function names (other than main) also follow this pattern of upper/lower case:
+<ul>
+<p> ProcessRecord()
+<p> GetUserChoice()
+<p> HandleError()
+</ul>
+<hr>
+As the semester goes along, we may add more standard notations.  If you find you need a variable
+that does not fit in these classes, create a new prefix and use it <b>consistently</b>.
+
+--PART-BOUNDARY=.19611051453.ZM29627.imm
+X-Zm-Content-Name: hungarian2.html
+Content-Description: Hypertext
+Content-Type: text/html ; name="hungarian2.html" ; charset=us-ascii
+
+<html> <head>
+<title>Greg's guide to Hungarian Notation</title>
+</head>
+<body background="tiles/stucco.jpeg">
+<h1>Hungarian Notation</h1>
+<h2>First, a little disclaimer:</h2>
+Please note that this guide is based on <em>MY</em> understanding of
+Hungarian notation, and may not be completely accurate.  Yes, I used to work
+at Microsoft, but I don't have the guide we used there anymore.  This document
+has been done almost entirely from memory and is based on how I've been 
+writing code for the past few years, so it's probably actually a bastardized
+version of the form of Hungarian notation used by Microsoft.  There's a very
+brief description of Hungarian notation in Charles Petzold's "Programming 
+Windows", which I checked with while writing this guide.  My intent is to go 
+into much more detail than he does, though.<p>
+If you DO know Hungarian, and notice anything wrong with this guide, please
+send me <a href="mailto:gregleg@telerama.lm.com">mail</a>.  Thanks.
+<h2>What is Hungarian notation?</h2>
+Hungarian Notation is a naming convention that (in theory) allows the 
+programmer to determine, the type and use of an identifier (variable, 
+function, constant, etc.)  It is frequently used in Windows programming, so a 
+quick guide (such as this one) may be useful if you're working with Windows 
+code but don't know the naming scheme.  Note that there is really no such 
+thing as "standard" Hungarian notation (at least as far as I've been able to
+determine).  The basic ideas remain the same, however, and the key is to aim
+for CONSISTENCY.
+<h2>Variables</h2>
+Variable names are probably the most common type of identifiers.  A variable
+name in Hungarian notation consists of three parts:  the <i>prefix</i> (or
+<i>constructor</i>), <i>base type</i> (or <i>tag</i>), and <i>qualifier</i>.  
+Not all of these elements will be present in all variable names -- the only 
+part that is really needed is the <i>base type</i>.
+<h3>Base Types (Tags)</h3>
+The <i>Tag</i> is NOT necessarily one of the types directly provided by the 
+programming language;  it may be application-defined (for example, a type 
+<tt>dbr</tt> might represent a database record structure).  <i>Tags</i> are
+short (usually two or three letters) descriptive reminders about the type of 
+value the variable stores.  This type will usually only be useful to someone 
+who knows the application and knows what the basic types the application uses 
+are;  for example, a tag <tt>co</tt> could just as easily refer to a 
+<i>co</i>ordinate, or a <i>co</i>lor.  Within a given application, however, 
+the <tt>co</tt> would always have a specific meaning -- all <tt>co</tt>'s 
+would refer to the same type of object, and all references to that type of 
+object would use the tag <tt>co</tt>.<p>
+<h4>Common Tags</h4>
+These are many basic types that are used in any application.  These tags are
+used for these types.<p>
+<table border=2>
+<tr><th>Tag</th><th>Description</th></tr>
+<tr><td><tt>f</tt></td><td>Boolean flag.  The <i>qualifier</i> should be used 
+to describe the condition that causes the flag to be set (for example, 
+<tt>fError</tt> might be used to indicate a variable that is set when an error
+condition exists, and clear when there is no error).  The actual data 
+representation may be a byte, a word, or even a single bit in a bitfield.</td></tr>
+<tr><td><tt>ch</tt></td><td>A single-byte character.</td></tr>
+<tr><td><tt>w</tt></td><td>A machine word (16 bits on Win3.1 X86 machines).
+This is a somewhat ambiguous tag, and it is often better to use a more 
+specific name.  (For example, a word that represents a count of characters is 
+better referred to as a <tt>cch</tt> than as a <tt>w</tt>.  See the 
+<i>prefixes</i> section for an explanation of the <tt>cch</tt> notation.)</td></tr>
+<tr><td><tt>b</tt></td><td>A byte (typically 8 bits).  See the warnings for 
+<tt>w</tt>.</td></tr>
+<tr><td><tt>l</tt></td><td>A long integer (typically 32 bits).  See the 
+warnings for <tt>w</tt>.</td></tr>
+<tr><td><tt>u</tt></td><td>An unsigned value.  Usually more accurately used as
+a prefix with one of the integer types described above.  For example, a 
+<tt>uw</tt> is an unsigned word.</td></tr>
+<tr><td><tt>r</tt></td><td>A single-precision real number (float)</td></tr>
+<tr><td><tt>d</tt></td><td>A double-precision real number (double)</td></tr>
+<tr><td><tt>bit</tt></td><td>A single bit.  Typically this is used to specify
+bits within other types;  it is usually more appropriate to use <tt>f</tt>.
+</td></tr>
+<tr><td><tt>v</tt></td><td>A void.  (Rather C-specific, meaning the type is 
+not specified.)  This type will probably never be used without the <tt>p</tt>
+<i>prefix</i>.  This would usually be used for generic subroutines (such as 
+<tt>alloc</tt> and <tt>free</tt>) that work with pointers but don't need to 
+refer to the specific type of data referenced by those pointers.</td></tr>
+<tr><td><tt>st</tt></td><td>A Pascal-type string.  That is, the first byte
+contains the length of the string, and the remainder contains the actual
+characters in the string.</td></tr>
+<tr><td><tt>sz</tt></td><td>A null-terminated (C-style) string.</td></tr>
+<tr><td><tt>fn</tt></td><td>A function.  This will almost always have a
+<tt>p</tt> prefix, as about the only useful thing you can do with a function
+(from a variable's perspective) is take the address of it.</td></tr>
+</table>
+<h3>Prefixes (Constructors)</h3>
+The base types are not usually sufficient to describe a variable, since
+variables frequently refer to more complex types.  For example, you may have
+a pointer to a database record, or an array of coordinates, or a count of
+colors.  In Hungarian notation, these extended types are described by the 
+variable's prefix.  The complete type of a variable is given by the 
+combination of the prefix(es) and base type.  Yes, it is possible to have more
+than one prefix -- for example, you may have a pointer to an array of database
+records.
+<h4>Common Constructors</h4>
+It is not usually necessary to create a new prefix, although it is certainly
+possible to do so.  The list of standard prefixes should be sufficient for
+most uses, however.<p>
+<table border=2>
+<tr><th>Constructor</th><th>Description</th></tr>
+<tr><td><tt>p</tt></td><td>A pointer.</td></tr>
+<tr><td><tt>lp</tt></td><td>A long (far) pointer.  (Used on machines with a
+segmented architecture, such as X86's under DOS or Win3.1).</td></tr>
+<tr><td><tt>hp</tt></td><td>A huge pointer.  (Similar to a far pointer, except
+that it handles crossing segment boundaries during pointer arithmetic
+correctly.)
+<tr><td><tt>rg</tt></td><td>An array.  An <tt>rgch</tt> is an array of 
+characters;  a <tt>pch</tt> could point to a specific element in this array.
+(The notation comes from viewing an array as a mathematical function -- the
+input is the index, and the output is the value at that index.  So the entire
+array is essentially the "range" of that function.)</td></tr>
+<tr><td><tt>i</tt></td><td>An index (into an array).  For example, an 
+<tt>ich</tt> could be used to index into an <tt>rgch</tt>.  I've also seen
+this used for resource IDs under Windows (which makes sense if you think
+about it -- a resource ID is an index into a resource table).</td></tr>
+<tr><td><tt>c</tt></td><td>A count.  <tt>cch</tt> could be the count of 
+characters in the <tt>rgch</tt>.  (As another example, note that the first 
+byte of an <tt>st</tt> is the <tt>cch</tt> of that string.)
+<tr><td><tt>d</tt></td><td>The difference between two instances of a type.
+For example, given a type <tt>x</tt> used to represent an X-coordinate on a
+graph, a <tt>dx</tt> could contain the difference on the X-axis of two such
+coordinates.</td></tr>
+<tr><td><tt>h</tt></td><td>A handle.  Handles are commonly used in Windows
+programming;  they represent resources allocated by the system and handed back
+to the application.  On other systems, a "handle" might be a pointer to a 
+pointer, in which case it might be clearer to use a <tt>pp</tt> (or 
+<tt>lplp</tt> if appropriate).</td></tr>
+<tr><td><tt>mp</tt></td><td>A specific type of array, a mapping.  This prefix 
+is followed by two types, rather than one.  The array represents a mapping
+function from the first type to the second.  For example, <tt>mpwErrisz</tt>
+could be a mapping of error codes (<tt>wErr</tt>) to indexes of message 
+strings (<tt>isz</tt>).</td></tr>
+<tr><td><tt>v</tt></td><td>A global variable (personally I prefer <tt>g</tt>
+for this)</td></tr>
+</table>
+<h3>Examples</h3>
+Tags and constructors are both in lower case, with no seperating punctuation,
+so some ambiguity is possible if you are not careful in choosing your
+representations.  For example, you probably shouldn't use <tt>pfn</tt> to
+represent a structure you've defined, as it could be taken as a pointer 
+(<tt>p</tt>) to a function (<tt>fn</tt>).  (Even if you <em>ARE</em> careful,
+some ambiguity is still possible.  For example, if you have a handle to a 
+pointer (unlikely, but who knows?), you'd want to represent this as 
+<tt>hp</tt>, which also means huge pointer.  Cases like these should be rare,
+however, and the true type should still be distinguishable from the context of
+the code.)<p>
+Here are some further examples of constructors + tags:<p>
+<table border=2>
+<tr><th>Variable</th><th>Description</th></tr>
+<tr><td><tt>pch</tt></td><td>A pointer to a character.</td></tr>
+<tr><td><tt>ich</tt></td><td>An index into an array of characters.</td></tr>
+<tr><td><tt>rgsz</tt></td><td>An array of null-terminated strings (most likely
+the values stored in the array are actually pointers to the strings, so you
+could arguably also use <tt>rgpsz</tt>).</td></tr>
+<tr><td><tt>rgrgx</tt></td><td>A two-dimensional array of <tt>x</tt>'s.  (An
+array of arrays of <tt>x</tt>'s.)</td></tr>
+<tr><td><tt>pisz</tt></td><td>A pointer to an index into an array of 
+null-terminated strings.  (Or possibly a pointer to a resource ID of a
+string -- the real meaning should be clear within the context of the code.)</td></tr>
+<tr><td><tt>lpcw</tt></td><td>Far pointer to a count of words.</td></tr>
+</table>
+<h3>Qualifiers</h3>
+Although the combination of constructors and tags are enough to specify the
+type of a variable, it won't be sufficient to <em>distinguish</em> the 
+variable from others of the same type.  This is where the third (optional)
+part of a variable name, the <i>qualifier</i>, comes in.  A qualifier is a
+short descriptive word or words (or reasonable facsimile) that describes 
+<em>HOW</em> the variable is used.  Some kind of punctuation should be used to
+distinguish the qualifier from the constructor + tag portion.  Typically this
+is done by making the first letter of the qualifier (or of each qualifier if
+you choose to use more than one word) upper-case.<p>
+The use of many variables will fall into the same basic categories, so there
+are several standard qualifiers:
+<table border=2>
+<tr><th>Qualifier</th><th>Description</th></tr>
+<tr><td><tt>First</tt></td><td>The first element in a set.  This will often be
+an index or a pointer (for example, <tt>pchFirst</tt> or <tt>iwFirst</tt>).
+<tr><td><tt>Last</tt></td><td>The last element in a set.  Both <tt>First</tt>
+and <tt>Last</tt> refer to valid values that <em>are</em> in a given set, and
+are often paired, such as in this sample C loop:
+<pre>
+for (iw = iwFirst; iw <= iwLast; iw++)
+    {
+    ...
+    }
+</pre></td></tr>
+<tr><td><tt>Min</tt></td><td>The first element in a set.  Similar to 
+<tt>First</tt>, but <tt>Min</tt> always refers to the first actual element
+in a set, while <tt>First</tt> may be used to indicate the first element 
+actually dealt with (if you're working with a substring, for example).
+<tr><td><tt>Max</tt></td><td>The upper limit in a set.  This is <em>NOT</em>
+a valid value;  <tt>xMax</tt> is usually equivalent to <tt>xLast + 1</tt>.  
+The above example loop could also be written as
+<pre>
+for (iw = iwFirst; iw < iwMax; iw++)
+    {
+    ...
+    }
+</pre>
+I've also seen <tt>Lim</tt> used to indicate the limit in much the same 
+manner.</td></tr>
+<tr><td><tt>Mac</tt></td><td>The <em>current</em> upper limit in a set.  This
+is similar to <tt>Max</tt>, but is used where the upper limit can vary (for 
+example, a variable length structure).
+<tr><td><tt>Sav</tt></td><td>A temporary saved value;  usually used when
+temporarily modifying variables that you want to restore later.</td></tr>
+<tr><td><tt>T</tt></td><td>A temporary variable -- one which will be used
+quickly in a given context and then disposed of or reused.</td></tr>
+<tr><td><tt>Src</tt></td><td>A source.  This is usually paired with 
+<tt>Dest</tt> in copy/transfer operations.</td></tr>
+<tr><td><tt>Dest</tt></td><td>A destination.  This is usually paired with
+<tt>Src</tt>.</td></tr>
+</table>
+<h3>Structures and structure members</h3>
+Structures are usually by definition their own types, so a given structure
+usually defines its own tag (for example, the <tt>dbr</tt> I used earlier in 
+this document).<p>
+Structure members should simply be named the same way variables are.  Since 
+the context is usually only within the structure itself, name conflicts are 
+less likely, so qualifiers are often not as necessary.  If you have multiple 
+instances of a variable type within the structure, you'll still need the 
+qualifiers, of course (for example, if you're creating a structure containing 
+name and address string records, you could name them <tt>szName</tt> and 
+<tt>szAddress</tt>).  If the language does not support seperate contexts for 
+each structure (I think the Microsoft Macro Assembler (MASM) falls into this 
+category, but I haven't worked with it in a few years), then the structure 
+name is appended to the name of the member as a qualifier.  (So the examples 
+given above might be named <tt>szNameDbr</tt> and <tt>szAddressDbr</tt> if 
+these fields appeared in the <tt>dbr</tt> structure.)
+<h2>Procedures</h2>
+The simple rules for naming variables don't always work quite as well for
+procedures.  This is because specifying what the procedure actually 
+<em>does</em> is important, and many procedures won't have a return value.  
+Also, the context for procedures is usually the entire program, so you have 
+more chance for naming conflicts.  To handle these problems, a few 
+modifications are made to the rules:
+<ol>
+<li>Procedure names are distinguished from variable names by using some 
+punctuation -- for example, function names have the first letter capitalized
+while variable names begin with lowercase letters.
+<li>If the procedure <em>explicitly</em> returns a value (as opposed to 
+implicitly returning one through a variable argument), then the procedure name
+will begin with the type of value that is returned.
+<li>If the procedure is a true function (that is, it operates on its
+parameters and returns a value with no side-effects), then it is typical to
+name it <tt>XFromYZ...</tt>, where <tt>X</tt> is the type returned and 
+<tt>Y</tt>, <tt>Z</tt>, etc., are the types of the parameters.  For example,
+<tt>DxFromWnd(hwnd)</tt> (or possibly <tt>DxFromHwnd(hwnd)</tt> if you really
+want to be specific) could be used for a function that returns the width
+of a window.
+<li>If the procedure has side-effects, then follow the type (if any) with a
+few words that describe what the procedure does.  Each word should be 
+capitalized.  For example, <tt>FTryMove()</tt> could be used to indicate a
+procedure that checks the validity of a move (in a game, for instance), and 
+returns a boolean value (true/false) to indicate if the move is valid.
+<li>If the procedure operates on an object, the type of the object should be
+appended to the name.  For example, <tt>InitFoo(pfoo)</tt> could indicate a 
+procedure that initializes a structure <tt>foo</tt> (or more accurately in 
+this case, a structure <tt>foo</tt> that the procedure is given a pointer 
+to). 
+</ol>
+<h2>Macros and constants</h2>
+Macros are usually handled the same way as procedures.  Constants may be 
+handled as variables (such as <tt>fTrue</tt> and <tt>fFalse</tt>), although 
+you'll often see constants defined in all upper-case (<tt>IWFIRST</tt>, for
+example).  Some people will use underscores to seperate parts of a constant
+name if they capitalize them (<tt>I_W_FIRST</tt>).  If I remember correctly,
+this capitaliztion is <em>NOT</em> really a part of "proper" Hungarian, but I
+use it myself to distinguish between constants and variables.
+<h2>Labels</h2>
+If you need a label for some reason, it can be considered to be a variation 
+on a procedure -- labels are effectively identifiers specifying a piece of 
+code.  Since labels don't take parameters or return a value, no types are 
+specified.  <tt>EndLoop</tt> or <tt>OutOfMem</tt> are typical examples.
+<hr>
+<font size=2>
+Click <a href="computer.html"><img src="inline/leftarrow.gif" width=24
+height=20 border=0 alt="here"></a> to go back.<p>
+Congratulations.  You've found the one page that some people might consider 
+semi-useful, and even then only a small segment of the software development
+community.  If even that much...<br>
+<address>Greg Legowski, 
+<a href="mailto:gregleg@telerama.lm.com">gregleg@telerama.lm.com</a></address>
+email -- For when it absolutely has to get lost at the speed of light.<p>
+This World Wide Web server is a service of <a href="http://www.lm.com/">
+Telerama Public Access Internet</a>.<p>
+<!-- hhmts start -->
+Last modified: Wed Sep 18 10:54:54 1996
+<!-- hhmts end -->
+</body> </html>

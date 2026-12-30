@@ -1,0 +1,65 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+<HTML>
+<HEAD>
+   <TITLE>Semi-automatic supervised classification of minerals from x-ray mapping images</TITLE>
+   <META NAME="GENERATOR" CONTENT="Mozilla/3.01Gold (X11; I; HP-UX B.10.20 9000/800) [Netscape]">
+</HEAD>
+<body bgcolor="#bbbbbb">
+<!BODY>
+
+<H3 ALIGN=CENTER>Semi-automatic supervised classification of minerals from x-ray mapping images</H3>
+
+<H4 ALIGN=CENTER>Allan A. Nielsen&sup1;, Harald Flesche&sup2;, Rasmus Larsen&sup1;, Johannes M. Rykkje&sup2; and<br>Mogens Ramm&sup3;</H4>
+
+<center>
+<p>&sup1;Department of Mathematical Modelling, Technical University of
+Denmark, Building 321,<br>
+DK-2800 Lyngby, Denmark, aa@imm.dtu.dk</p>
+<p>&sup2;Norsk Hydro Research Centre,
+<br>N-5020 Bergen, Norway, Harald.Flesche@nho.hydro.com</p>
+<p>&sup3;Norsk Hydro Technology and Competence, N-1321 Stabekk, Norway
+</p>
+</center>
+
+<CENTER><P><B>Abstract</B></P></CENTER>
+
+<P>
+This paper addresses the problem of classifying minerals common in siliciclastic
+and carbonate rocks.
+Twelve chemical elements are mapped from thin sections
+by energy dispersive spectroscopy (EDS) in a
+scanning electron microscope (SEM).
+Traditional multivariate statistical
+methods and extensions hereof are applied to perform the classification.
+First, training and validation sets are grown from one or a few seed points by a
+method that ensures spatial and spectral
+closeness of observations.
+Spectral closeness is obtained by excluding observations that have
+high Mahalanobis distances to the training class mean.
+Spatial closeness is obtained by requesting connectivity.
+Second, class consistency is controlled by forcing each class into 5-10 subclass
+es and checking the separability of these sub-classes by means of canonical discriminant analysis.
+Third, class separability is checked by means of the Jeffreys-Matusita distance
+and the posterior probability of a class mean being classified as another class.
+Fourth, the actual
+classification is carried out based on four supervised classifiers all assuming
+multi-normal distributions: simple quadratic, a contextual quadratic and two hierarchical quadratic
+classifiers.
+Overall weighted misclassification rates for all quadratic classifiers are very
+low, for both the
+training (0.25%-0.33%) and validation sets (0.65%-1.13%).
+Finally, the number of rejected observations in routine runs is checked to control the performance of the SEM image acquisition
+and the classification.
+Although the contextual classifier performs (marginally) best on the
+validation set, the simple quadratic classifier is
+chosen in routine classifications because of the lower processing time required.
+This method is
+presently used as a routine petrographical analysis method at Norsk Hydro Research Centre.
+</P>
+
+<P>
+This paper focusses on the semi-automatic training and validation set generation.
+</P>
+
+</BODY>
+</HTML>
