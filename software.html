@@ -1,0 +1,374 @@
+<html>
+<head><title>Allan Aasbjerg Nielsen, software</title></head>
+<body bgcolor="#bbbbbb" style='font-family:Verdana'>
+<!body>
+<h1>Software</h1>
+<!font size="+1">
+
+<p>
+The Matlab code to deal with polarimetric SAR data mentioned below is available on
+<a href="https://github.com/allananielsen/complex-Wishart-SAR-change.git">GitHub</a> also.
+</p>
+
+<p>
+Matlab code for fast determination of eigenvalues of multilook polarimetric SAR data in the covariance matrix representation and for establishing the Loewner order of such matrices is given (in a zip file) with the papers
+<a href="http://www2.imm.dtu.dk/pubdb/p.php?7128">The Loewner Order and Direction of Detected Change in Sentinel-1 and Radarsat-2 Data</a> (which describes the methods)
+and
+<a href="http://www2.imm.dtu.dk/pubdb/p.php?7151">Fast matrix based computation of eigenvalues and the Loewner order in PolSAR data</a> (which describes the fast implementations in the software).
+<b>
+If you use the code given here you must cite either of or both these papers.
+</b>
+</p>
+
+<p>
+Matlab code to perform change detection in a time series of multilook polarimetric SAR data in the covariance matrix representation is given (in a zip file) with the papers
+<a href="http://www2.imm.dtu.dk/pubdb/p.php?6825">Determining the points of change in time series of polarimetric SAR data</a> (which describes the method)
+and
+<a href="http://www2.imm.dtu.dk/pubdb/p.php?7027">Visualization of and software for omnibus test based change detected in a time series of polarimetric SAR data</a> (which describes visualizations of change detected and software).
+Such data may be obtained from spaceborne instruments such as ALOS, COSMO-SkyMed, RADARSAT-2, Sentinel-1, TerraSAR-X, or Yaogan.
+<b>
+If you use the code given here or
+<a href="http://mortcanty.github.io/src/">Dr. Morton J. Canty</a>'s
+ENVI/IDL code or his
+Docker/Google Earth Engine versions, you must cite either of or both these papers.
+</b>
+</p>
+
+<p>
+Matlab code to perform change detection between multilook polarimetric SAR data in the covariance matrix representation acquired at two time points, is given (in a zip file) with the paper
+<a href="http://www2.imm.dtu.dk/pubdb/p.php?6827">Change Detection in Full and Dual Polarization, Single- and Multi-Frequency SAR Data</a>.
+<b>
+If you use this code you must cite this paper.
+</b>
+</p>
+
+<p>
+<!a href="http://www2.imm.dtu.dk/pubdb/views/edoc_download.php/5925/zip/imm5925.zip">
+Matlab code to calculate kernel versions of
+principal component analysis (PCA),
+maximum autocorrelation factor (MAF)
+and kernel minimum noise fraction (MNF) analysis
+is given (in a zip file) with
+<a href="http://www2.imm.dtu.dk/pubdb/p.php?5925">Kernel maximum autocorrelation factor and minimum noise fraction transformations</a>.
+The code supports ENVI or ENVI-like header files.
+<b>
+If you use this software you must cite this paper.
+</b>
+</p>
+
+<p>
+<a href="http://www2.imm.dtu.dk/pubdb/views/edoc_download.php/3620/zip/imm3620.zip">Zip'ed</a>
+Matlab code to perform multivariate alteration detection
+(MAD)
+analysis,
+maximum autocorrelation factor (MAF) analysis,
+canonical correlation analysis (CCA) and
+principal component analysis (PCA)
+on multivariate image data
+can be obtained here.
+Versions supporting ENVI or ENVI-like header files
+including code for the iteratively reweighted (IR-MAD) method
+and associated automatic normalization,
+are available also
+<a href="http://www2.imm.dtu.dk/pubdb/views/edoc_download.php/4695/zip/imm4695.zip">zip'ed</a>.
+The
+<a href="http://www.imm.dtu.dk/~aa/mafmad.html">MAD</a>
+method was developed by
+myself and
+<a href="http://www.imm.dtu.dk/~kc">Knut Conradsen</a>,
+see also
+<a href="http://www2.imm.dtu.dk/pubdb/p.php?1220">our original MAD paper</a>
+(with James J. Simpson, University of California San Diego)
+and
+<a href="http://www2.imm.dtu.dk/pubdb/p.php?4695">my IR-MAD paper</a>
+on an iterated extension to the original method.
+Come back and check for new versions from time to time
+<!(last update 11 Apr 2007;>
+<!(last update 5 Nov 2008;>
+<!(last update 19 Sep 2010;>
+(last update 20 Sep 2010;
+code for non-header versions is <i><b>not</b></i> updated anymore).
+<!b>
+<!i>
+<!font color="#fc0000">
+<b>
+If you use this software do not forget to acknowledge the source.
+If you use the function(s) for IR-MAD (also called iMAD) analysis
+you must cite my
+<a href="http://www2.imm.dtu.dk/pubdb/p.php?4695">IR-MAD paper</a>,
+if you use the function(s) for IR-MAD/iMAD normalization you must cite the
+<a href="http://www2.imm.dtu.dk/pubdb/p.php?5362">IR-MAD normalization paper</a>
+by Morton J. Canty and myself.
+</b>
+</p>
+
+<p>
+<a href="mailto:aa@space.dtu.dk">Comments</a>
+especially on blunders in the code are most welcome.
+<!/font>
+<!/i>
+<!/b>
+</p>
+
+<p>
+<!a href="http://www.fz-juelich.de/ste/remote_sensing">
+<!a href="http://mcanty.homepage.t-online.de">
+<a href="http://mortcanty.github.io/src/">Dr. Morton J. Canty</a>
+of
+<a href="http://www.fz-juelich.de">FZ J&uuml;lich</a>,
+Germany,
+has written several extensions for the
+ENVI
+remote sensing environment in
+IDL
+and Python
+including
+kernel PCA, the kernel MAF/MNF transformations,
+IR-MAD change detection, automatic radiometric normalization using
+MAD, and change detection in time series of covariance matrix multilook polSAR data.
+The software is freely available and is described in his
+textbook
+<!a href="https://www.crcpress.com/Image-Analysis-Classification-and-Change-Detection-in-Remote-Sensing-With/Canty/9781466570375">
+<font color="#0000cc">
+Image Analysis, Classification and Change Detection in Remote Sensing: With Algorithms for ENVI/IDL and Python,
+</font>
+<!/a>
+fourth revised edition, Taylor & Francis, CRC Press, 2019.
+</p>
+
+<p>
+Some of my newer code was written partly within
+<a href="http://cordis.europa.eu/project/rcn/206544_en.html">DataBio</a>, see also
+<a href="http://www.databio.eu">here</a>,
+Data-Driven Bioeconomy (2017-2019) under the Information and Communication Technologies Call of the EU Horizon 2020 Programme.
+Some of both Mort's and my older code was written partly within
+<a href="http://gmoss.jrc.it">GMOSS</a>,
+Global MOnitoring for Stability and Security (2004-2008),
+a Network of Excellence
+in the
+Aeronautics and Space
+Priority of the Sixth Framework Programme
+of the European Union.
+</p>
+
+<hr>
+
+<p>
+Here are some older programs (some of these links are to man pages for programs written in C for the command line oriented HIPS(-2) image processing system [these links are to pdf files], others are links to Matlab code [these links are to zip files]):
+</p>
+
+<p>
+I have written a few computer
+programs myself, and I have initiated and/or influenced work resulting in
+a number of programs written by colleagues, Ph.D. students and M.Sc. students.
+These programs center around statistics,
+multivariate analysis, spatial (geostatistical)
+data analysis, and hyper-spectral (remote sensing) tools.
+In several programs the data may be sampled on a regular grid as well as
+irregularly.
+The most important ones are listed alphabetically below
+(with co-workers/program authors mentioned).
+
+<ul>
+<li><a href="http://www.imm.dtu.dk/~aa/a2h.pdf">a2h</a>
+- `rectangular' ASCII data to IMM defined irregular HIPS format
+<li><a href="http://www.imm.dtu.dk/~aa/bil.pdf">bil</a>
+- band-interleave by line to IMM defined HIPS BIL format
+(<a href="http://www.imm.dtu.dk/~rl/homepage.html">Rasmus Larsen</a>)
+<li>bioopt - bio-optical modelling by the matrix inversion method
+<li><a href="http://www.imm.dtu.dk/~aa/bip.pdf">bip</a>
+- band-interleave by pixel to IMM defined HIPS BIP format
+<li>boxcox - calculate Box-Cox transformation
+<li>cancorr - canonical correlations analysis
+(<a href="http://www.imm.dtu.dk/~ar/homepage.html">Anders Rosholm</a>)
+<li>cem
+- constrained energy minimisation (CEM), also known as matched filtering
+<li><a href="http://www.imm.dtu.dk/~aa/chi2.pdf">chi2</a> - read chi square test statistic and output significance level
+<li><a href="http://www.imm.dtu.dk/~aa/cloude.pdf">cloude</a> - Cloude/Pottier decomposition of complex polarimetric radar signal
+<li><a href="http://www.imm.dtu.dk/~aa/cokrig.pdf">cokrig</a> - 2-D cokriging estimation of irregularly sampled data
+(<a href="http://www.imm.dtu.dk/~kah/homepage.html">Karsten Hartelius</a>)
+<li><!a href="http://www.imm.dtu.dk/~aa/cov2corr.pdf">
+cov2corr
+<!/a>
+- calculate correlation matrix from variance/covariance matrix
+<li><a href="http://www.imm.dtu.dk/~aa/crosstab.pdf">crosstab</a>
+- contingency table (or crosstabulation) analysis
+<li>crossv - calculate traditional 1- and 2-D cross-semivariograms,
+cross-covariance and cova functions of irregularly spaced data
+(<a href="http://www.imm.dtu.dk/~kah/homepage.html">Karsten Hartelius</a>)
+<li>crossv2d - calculate various types of (1- and) 2-D cross-semivariograms,
+cross-covariance and cova functions of irregularly spaced data
+<li>decorr - RGB to principal components, stretch PCs, PCs to RGB
+<li><a href="http://www.imm.dtu.dk/~aa/disc.pdf">disc</a>
+- pixelwise, hierarchical and contextual classification with feature selection
+(<a href="http://www.imm.dtu.dk/~rl/homepage.html">Rasmus Larsen</a>)
+<li>distdisp - calculate distance between two variance/covariance matrices
+<li><a href="http://www.imm.dtu.dk/~aa/eqdisp.pdf">eqdisp</a>
+- Wishart test for equal dispersion matrices
+<li><a href="http://www.imm.dtu.dk/~aa/eqmeandisp.pdf">eqmeandisp</a>
+- Wishart based test for simultaneous equal means and dispersion matrices
+<li><a href="http://www.imm.dtu.dk/~aa/fuzzy.pdf">fuzzy</a>
+- fuzzy c-means spectral and spatial cluster analysis
+(<a href="http://www.imm.dtu.dk/~kbh/homepage.html">Klaus Baggesen Hilger</a>
+and
+Dan Rasmussen)
+<li>gamv2h - HIPS driver for calculation of cross-semivariograms and
+cross-covariance functions with GSLIB's gamv2
+<!li get_train - get observations under mask (to stdout column-wise)>
+<li><a href="http://www.imm.dtu.dk/~aa/histobe.pdf">histobe</a>
+- histogram match to beta distribution
+<li>hpca - Hebbian (linear) principal component analysis 
+<li><a href="http://www.imm.dtu.dk/pubdb/p.php?6273/">icda2.m</a> - iterated canonical discriminant analysis for two groups
+<li><a href="http://www.imm.dtu.dk/~aa/ihs2rgb.pdf">ihs2rgb</a>
+- transform a 3-frame sequence from IHS to RGB
+(<a href="http://www.imm.dtu.dk/~rl/homepage.html">Rasmus Larsen</a>)
+<li>ihsdecorr - RGB to IHS, stretch S, IHS to RGB
+<li><a href="http://www.cybernet.dk/users/jdh/">imaging</a> - statistical image analysis for Microsoft Windows
+(<a href="http://www.imm.dtu.dk/~jdh/homepage.html">Johan Dor&eacute; Hansen</a>
+and
+<a href="http://www.imm.dtu.dk/~rl/homepage.html">Rasmus Larsen</a>)
+<!li>
+<li>imshowrgb.m</a> - display three bands from image cube as RGB with good stretching
+<!isodata - unsupervised clustering>
+<li>kcca - kernel canonical correlation analysis (CCA)
+<li>kcem - kernel constrained energy minimization (CEM)
+<li><a href="http://www2.imm.dtu.dk/pubdb/views/edoc_download.php/5925/zip/imm5925.zip">kmaf</a>
+- kernel maximum autocorrelation factor (MAF) analysis
+<li><a href="http://www2.imm.dtu.dk/pubdb/views/edoc_download.php/5925/zip/imm5925.zip">kmnf</a>
+- kernel minimum noise fraction (MNF) analysis
+<li><a href="http://www2.imm.dtu.dk/pubdb/views/edoc_download.php/5925/zip/imm5925.zip">kpca</a>
+- kernel principal component analysis (PCA)
+<li>ktcimf - kernel target constrained interference minimization filter (TCIMF)
+<li><a href="http://www.imm.dtu.dk/~aa/krig.pdf">krig</a>
+- 2-D (simple, ordinary or universal) kriging estimation of irregularly
+spaced data (Henrik Juul Hansen)
+<li>ktb3dh - HIPS driver for 2- or 3-D (simple, ordinary or universal) kriging
+estimation of irregularly spaced data with GSLIB's ktb3d
+<li><a href="http://www.imm.dtu.dk/~aa/location.pdf">location</a>
+- make location map of IMM defined irregular HIPS data
+<li>logres - logarithmic and supremum residuals
+(<a href="http://www.imm.dtu.dk/~rl/homepage.html">Rasmus Larsen</a>)
+<li><a href="http://www.imm.dtu.dk/~aa/maf.pdf">maf</a>
+- perform a wide range of multivariate orthogonal transformations such
+as principal component, MAF, MNF, canonical analyses, etc.
+(<a href="http://www.imm.dtu.dk/~rl/homepage.html">Rasmus Larsen</a>);
+<li><a href="http://www.imm.dtu.dk/~aa/musecc.pdf">musecc</a> - multiset canonical correlations analysis
+<li><a href="http://www.imm.dtu.dk/~aa/nndif.pdf">nndif</a>
+- replace value with difference with nearest neighbour in irregularly spaced data
+<li><a href="http://www.imm.dtu.dk/~aa/osp.pdf">osp</a>
+- orthogonal subspace projection
+<li><a href="http://www.imm.dtu.dk/~aa/owaov.pdf">owaov</a>
+- one-way analysis of variance
+<li><!a href=http://www.imm.dtu.dk:/~aa/pls.pdf">pls</a>
+- partial least squares (PLS) regression
+<li>project - project data in hyper-dimensional feature space onto a vector
+<li><a href="http://www.imm.dtu.dk/~aa/regcovmat.pdf">regcovmat</a>
+- regularise class dispersion matrices
+<li><a href="http://www.imm.dtu.dk/~aa/rgb2ihs.pdf">rgb2ihs</a>
+- transform multiples of three frames from RGB to IHS
+<li><a href="http://www.imm.dtu.dk/~aa/rankcorr.pdf">rankcorr</a>
+- calculate linear and rank correlations
+<li><a href="http://www.imm.dtu.dk/~aa/roprc.pdf">roprc</a>
+- robust principal components analysis
+(<a href="http://www.imm.dtu.dk/~rl/homepage.html">Rasmus Larsen</a>)
+<li><a href="http://www.imm.dtu.dk/~aa/saturate.pdf">saturate</a>
+- saturate, standardize and stretch linearly
+<li>simplestats - simple statistics, 1st, 2nd, 3rd and 4th order moments
+<li><a href="http://www.imm.dtu.dk/~aa/seed.pdf">seed</a>
+- growing of trainingsets for classification
+(<a href="http://www.imm.dtu.dk/~rl/homepage.html">Rasmus Larsen</a>
+and
+<a href="http://www.imm.dtu.dk/~jdh/homepage.html">Johan Dor&eacute; Hansen</a>)
+<li>semivarmodel - estimate semivariogram model based on experimental semivariogram
+<li>sep2dfilter - calculate whether a 2-D filter is separable and if so, separate
+<li>specInfoDiv - calculate spectral information divergence (i.e., the symmetrized Kullback-Leibler divergence or relative entropy) between all spectra in two image cubes
+<li>specInfoDivRef - calculate spectral information divergence (i.e., the symmetrized Kullback-Leibler divergence or relative entropy) between all spectra in an image cube and a reference spectrum
+<li>sigma_n - estimate noise covariance matrix of irregularly spaced data
+(<a href="http://www.imm.dtu.dk/~kah/homepage.html">Karsten Hartelius</a>)
+<li>specInfoMeas - calculate spectral information measure (i.e., the entropy) of all spectra in an image cube
+<li><a href="http://www.imm.dtu.dk/~aa/spam.pdf">spam</a>
+- spectral angle mapper
+<li><a href="http://www.imm.dtu.dk/~aa/specang.pdf">specang</a>
+- spectral angle change detection
+<li><a href="http://www.imm.dtu.dk/~aa/standard.pdf">standard</a>
+- standardize float image to desired mean and stddev
+<li>tcimf
+- target constrained interference minimization filter (TCIMF)
+<li><a href="http://www.imm.dtu.dk/~aa/unmix.pdf">unmix</a>
+- full and partial spectral unmixing
+<li><a href="http://www.imm.dtu.dk/~aa/wallis.pdf">wallis</a>
+- Wallis filter
+(<a href="http://www.cti.dtu.dk/people/people.view.php?id=10059">Nette Schultz</a>)
+<li><a href="http://www.imm.dtu.dk/~aa/wavetr.pdf">wavetr</a>
+- 1-D, 2-D or 3-D wavelet transformation
+<li><a href="http://www.imm.dtu.dk/~aa/wishart.pdf">wishart</a>
+- test for equality in two comlex polarimetric radar signals
+(can be used to carry out change detection in polarimetric SAR data)
+<li>wishart_det - calculate determinants of all pixels in covariance representation of polarimetric SAR image data
+<li>wishart_change - based on the complex Wishart distribution calculate change between two polarimetric SAR images in the covariance representation
+<li>wishart_change_dualk - based on the complex Wishart distribution calculate change between several dual pol SAR images in the covariance representation
+</ul>
+
+<p>
+Other programs
+that relate to this type of
+(exploratory) data analysis
+written by colleagues and students
+comprise
+
+<ul>
+<li><a href="http://www.imm.dtu.dk/~aa/epp.pdf">epp</a>
+- exploratory projection pursuit
+(Kristian Windfeld)
+<li><a href="http://www.imm.dtu.dk/~aa/grandtour.pdf">grandtour</a>
+- grand tour
+(Kristian Windfeld)
+<li><a href="http://www.imm.dtu.dk/~aa/acecancor.pdf">acecancor</a>
+- non-linear canonical correlations analysis via ACE
+(Kristian Windfeld)
+<li><a href="http://www.imm.dtu.dk/~aa/glcm.pdf">glcm</a>
+- gray level cooccurrence matrices
+(<a href="http://www.imm.dtu.dk/~jmc/homepage.html">J. Michael Carstensen</a>)
+<li>lintrans - linear/affine transformations of multivariate data
+(<a href="http://www.imm.dtu.dk/~rl/homepage.html">Rasmus Larsen</a>)
+<li>mace - non-linear multiset canonical correlations analysis via ACE
+(<a href="http://www.imm.dtu.dk/~kbh/homepage.html">Klaus Baggesen Hilger</a>)
+</ul>
+
+plus several others (which may be added later).
+
+<hr>
+
+(The information below is a little backdated).
+
+<p>
+With
+<a href="http://www.imm.dtu.dk/~jmc/homepage.html">J. Michael Carstensen</a>
+I maintain a collection of IMM written programs
+for analysis of spatial and image data.
+The programs come in two groups, one of which is freely distributed.
+All programs run under UNIX and comply with the
+<a href="http://www.cns.nyu.edu/home/msl/hipsdescr.cgi">HIPS</a>
+image format
+(<a href="http://www.cns.nyu.edu/home/msl/index.html">Michael Landy</a>).
+HIPS comes with source code and is very open
+and easily extended with your own software.
+
+<p>
+<a href="http://www.imm.dtu.dk/~aa/hips_imm_pub.html">List of freely distributed HIPS programs</a>
+from the IMM Section for Image Analysis.
+(These programs are good with HIPS only and they are distributed with HIPS
+at the time of purchase.)
+</p>
+
+<p>
+<a href="http://www.imm.dtu.dk/~aa/hips_imm.html">List of other HIPS programs</a>
+from the IMM Section for Image Analysis.
+</p>
+
+<hr>
+
+<p>
+See my <a href="http://www.imm.dtu.dk/~aa/">homepage</a>.
+</body>
+</html>
